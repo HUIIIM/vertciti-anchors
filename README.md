@@ -9,3 +9,7 @@ See `anchors/README.md` in vertciti-website for the design.
 
 This repo is archived read-only as a pointer. Registered in
 `HUIIIM/.github` `standards/repos.json` with status `archive`.
+
+## Status and licence
+
+Archived, proprietary, all rights reserved. No licence is granted for the contents of this repository.
